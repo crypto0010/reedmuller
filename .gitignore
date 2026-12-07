@@ -1,0 +1,10 @@
+sim/sim_*/
+silicon/proj*/
+impl/out_*/
+.Xil/
+xsim.dir/
+*.jou
+*.log
+*.pb
+*.backup.*
+__pycache__/
