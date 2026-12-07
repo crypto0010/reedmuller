@@ -101,3 +101,7 @@ The board LEDs show:
 The masking claims are first-order and hold within the glitch- and
 transition-extended robust probing model, as evaluated in simulation (PROLEAD).
 No physical (power/EM) leakage assessment has been performed.
+
+## License
+
+MIT License, see [LICENSE](LICENSE).
